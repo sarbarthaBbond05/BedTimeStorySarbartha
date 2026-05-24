@@ -34,7 +34,7 @@ def generate_story(char, place, moral):
         f"(about 250-300 words) appropriate for a 5-year-old child. Ensure the tone is cozy and comforting. "
         f"Write a story about a main character named {char}, set in {place}. The story must naturally teach this lesson: {moral}. "
         f"Give the story a whimsical title at the very top."
-        f"In the last line tell that the story teller is Sarbartha"
+        f"In the last line tell that the story teller is Sarbartha and wishing you a sweet dream little one"
     )
     
     try:
